@@ -1,0 +1,102 @@
+{
+  "header": {
+    "title": "AlphaCRM UI-Playground",
+    "subtitle": "Evaluierung von mehrsprachigen Layouts, RTL/LTR, Theming, Datumsauswahl und Datentabellen",
+    "languageLabel": "Sprache",
+    "theme": {
+      "label": "Design",
+      "groups": { "light": "Helle Designs", "dark": "Dunkle Designs" },
+      "names": {
+        "light-default": "Hell Standard",
+        "light-ocean": "Hell Ozean",
+        "light-emerald": "Hell Smaragd",
+        "dark-default": "Dunkel Standard",
+        "dark-ocean": "Dunkel Ozean",
+        "dark-violet": "Dunkel Violett"
+      }
+    }
+  },
+  "typography": {
+    "badge": "Typografie & Schreibrichtung",
+    "heading": "Customer-Relationship-Management für unabhängige Teams",
+    "p1": "AlphaCRM hilft unabhängigen Vertriebsteams dabei, Kunden zu organisieren, Verkaufschancen zu verfolgen und tägliche Aktivitäten zu verwalten.",
+    "p2": "Kundeninformationen sollten jederzeit leicht zugänglich bleiben – selbst bei der Zusammenarbeit über mehrere Organisationen hinweg.",
+    "p3Prefix": "Dieser Playground zeigt, wie sich ",
+    "p3Bold": "Typografie, Layout-Richtung, Komponenten und Themes",
+    "p3Suffix": " in verschiedenen Sprachen verhalten.",
+    "bulletsTitle": "Wichtige UI-Funktionen im Test:",
+    "bullets": {
+      "b1": "Sofortiger Wechsel zwischen RTL- und LTR-Layout ohne Neuladen der Seite",
+      "b2": "Gut lesbare persische und lateinische Typografie mit ausgewogener Zeilenhöhe und Abständen",
+      "b3": "Konsistente Kontraste bei den hellen und dunklen Farb-Tokens von shadcn/ui",
+      "b4": "Sauber ausgerichtete Buttons, Badges, Eingabefelder und Radix-Portal-Overlays in jeder Richtung"
+    },
+    "infoTitle": "Evaluierung mehrsprachiger Layouts",
+    "infoMessage": "Beim Wechsel zwischen Englisch, Persisch und Deutsch werden Dokumentrichtung, Schriftarten, Radix-Portal-Ausrichtung und gebietsschemaspezifische Formatierungen sofort aktualisiert.",
+    "primaryButton": "Verkaufschance erstellen",
+    "secondaryButton": "Aktivitätsprotokoll anzeigen"
+  },
+  "datePicker": {
+    "title": "Datumsauswahl-Playground",
+    "description": "Evaluierung von lokalisierter Einzeldatumsauswahl, Formatierung, Popover-Ausrichtung und RTL-Monatsnavigation.",
+    "fieldLabel": "Wiedervorlagedatum",
+    "placeholder": "Datum auswählen",
+    "selectedLabel": "Ausgewähltes Datum",
+    "noDateSelected": "Kein Datum ausgewählt",
+    "previewLabel": "Formatierte Datumsvorschau",
+    "isoLabel": "Lokaler Kalenderwert (YYYY-MM-DD)",
+    "todayButton": "Heute",
+    "clearButton": "Datum zurücksetzen",
+    "persianCalendarNoteTitle": "Automatischer Wechsel zwischen Dschalali- und gregorianischem Kalender",
+    "persianCalendarNote": "Hinweis: Bei Auswahl von Persisch (فارسی) wechselt die Datumsauswahl automatisch auf den Dschalali-Kalender (persischen Sonnenkalender) mit persischen Monats-/Wochentagsnamen und Ziffern, während das ausgewählte Datum kalenderunabhängig erhalten bleibt.",
+    "ariaNextMonth": "Zum nächsten Monat",
+    "ariaPrevMonth": "Zum vorherigen Monat"
+  },
+  "customers": {
+    "title": "Kundendatentabelle",
+    "description": "Evaluierung von TanStack Table mit Sortierung, globaler Suche, Seitennummerierung, Zeilenauswahl, Status-Badges und Zeilendialogen.",
+    "searchLabel": "Kunden suchen",
+    "searchPlaceholder": "Nach Name, E-Mail oder Telefon suchen...",
+    "clearSearch": "Suche leeren",
+    "selectedCount": "{{selected}} von {{total}} Zeile(n) ausgewählt",
+    "columns": {
+      "selectAll": "Alle Zeilen auswählen",
+      "selectRow": "Zeile für {{name}} auswählen",
+      "name": "Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "status": "Status",
+      "createdAt": "Erstellt am",
+      "actions": "Aktionen"
+    },
+    "status": {
+      "active": "Aktiv",
+      "inactive": "Inaktiv"
+    },
+    "actions": {
+      "openMenu": "Aktionen für {{name}} öffnen",
+      "menuLabel": "Aktionen",
+      "view": "Anzeigen",
+      "edit": "Bearbeiten"
+    },
+    "empty": {
+      "title": "Keine Kunden gefunden",
+      "description": "Keine Kundendatensätze entsprechen Ihrem aktuellen Suchfilter."
+    },
+    "pagination": {
+      "pageInfo": "Seite {{current}} von {{total}}",
+      "previous": "Zurück",
+      "next": "Weiter"
+    },
+    "dialogs": {
+      "viewTitle": "Kundendetails",
+      "viewDescription": "Vorschau eines Beispiel-Kundenprofils in AlphaCRM.",
+      "editTitle": "Kunde bearbeiten",
+      "editDescription": "Beispiel-Kundenfelder lokal in diesem Playground aktualisieren.",
+      "customerId": "Kunden-ID",
+      "close": "Schließen",
+      "cancel": "Abbrechen",
+      "save": "Änderungen speichern"
+    }
+  }
+}

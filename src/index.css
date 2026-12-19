@@ -1,0 +1,256 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * Theme system
+ * ------------
+ * next-themes (attribute="class") puts exactly ONE of these classes on <html>:
+ *   light-default | light-ocean | light-emerald | dark-default | dark-ocean | dark-violet
+ * Each class only redefines the semantic shadcn tokens below; components use
+ * `bg-background`, `text-primary`, ... and never hardcode colors.
+ * `:root` shares the Light Default tokens so the page is styled before any class is applied.
+ *
+ * Tailwind's `dark:` variant must match ALL dark themes (and the element itself),
+ * so the default `.dark *` selector is replaced with an explicit list.
+ */
+@custom-variant dark (
+  &:where(
+    .dark-default,
+    .dark-default *,
+    .dark-ocean,
+    .dark-ocean *,
+    .dark-violet,
+    .dark-violet *
+  )
+);
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --font-sans: var(--app-font-sans);
+}
+
+/* Non-theme settings (radius + typography) */
+:root {
+  --radius: 0.625rem;
+  --app-font-sans:
+    "Inter Variable", "Vazirmatn Variable", ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* 1. Light Default: neutral, clean, professional */
+:root,
+.light-default {
+  color-scheme: light;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.5 0 0);
+  --accent: oklch(0.95 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+}
+
+/* 2. Light Ocean: blue accents, cool backgrounds */
+.light-ocean {
+  color-scheme: light;
+  --background: oklch(0.975 0.012 235);
+  --foreground: oklch(0.22 0.045 255);
+  --card: oklch(0.995 0.005 235);
+  --card-foreground: oklch(0.22 0.045 255);
+  --popover: oklch(0.995 0.005 235);
+  --popover-foreground: oklch(0.22 0.045 255);
+  --primary: oklch(0.5 0.17 255);
+  --primary-foreground: oklch(0.985 0.005 235);
+  --secondary: oklch(0.935 0.03 235);
+  --secondary-foreground: oklch(0.28 0.07 255);
+  --muted: oklch(0.945 0.02 235);
+  --muted-foreground: oklch(0.46 0.045 250);
+  --accent: oklch(0.91 0.05 235);
+  --accent-foreground: oklch(0.28 0.09 255);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.89 0.03 235);
+  --input: oklch(0.87 0.035 235);
+  --ring: oklch(0.6 0.15 250);
+  --chart-1: oklch(0.55 0.19 255);
+  --chart-2: oklch(0.65 0.14 220);
+  --chart-3: oklch(0.72 0.12 195);
+  --chart-4: oklch(0.45 0.15 270);
+  --chart-5: oklch(0.78 0.1 240);
+}
+
+/* 3. Light Emerald: green accents, subtle natural surfaces */
+.light-emerald {
+  color-scheme: light;
+  --background: oklch(0.975 0.014 155);
+  --foreground: oklch(0.22 0.04 165);
+  --card: oklch(0.995 0.006 155);
+  --card-foreground: oklch(0.22 0.04 165);
+  --popover: oklch(0.995 0.006 155);
+  --popover-foreground: oklch(0.22 0.04 165);
+  --primary: oklch(0.48 0.12 160);
+  --primary-foreground: oklch(0.985 0.008 155);
+  --secondary: oklch(0.94 0.03 155);
+  --secondary-foreground: oklch(0.28 0.06 165);
+  --muted: oklch(0.945 0.02 155);
+  --muted-foreground: oklch(0.45 0.045 160);
+  --accent: oklch(0.915 0.05 155);
+  --accent-foreground: oklch(0.28 0.08 165);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.895 0.03 155);
+  --input: oklch(0.875 0.035 155);
+  --ring: oklch(0.6 0.12 160);
+  --chart-1: oklch(0.55 0.13 160);
+  --chart-2: oklch(0.68 0.15 135);
+  --chart-3: oklch(0.6 0.1 190);
+  --chart-4: oklch(0.8 0.15 110);
+  --chart-5: oklch(0.45 0.09 175);
+}
+
+/* 4. Dark Default: neutral dark */
+.dark-default {
+  color-scheme: dark;
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.31 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+}
+
+/* 5. Dark Ocean: deep navy backgrounds, blue accents */
+.dark-ocean {
+  color-scheme: dark;
+  --background: oklch(0.19 0.045 255);
+  --foreground: oklch(0.96 0.012 235);
+  --card: oklch(0.235 0.05 255);
+  --card-foreground: oklch(0.96 0.012 235);
+  --popover: oklch(0.235 0.05 255);
+  --popover-foreground: oklch(0.96 0.012 235);
+  --primary: oklch(0.72 0.14 240);
+  --primary-foreground: oklch(0.19 0.05 255);
+  --secondary: oklch(0.3 0.05 255);
+  --secondary-foreground: oklch(0.96 0.012 235);
+  --muted: oklch(0.29 0.045 255);
+  --muted-foreground: oklch(0.75 0.045 240);
+  --accent: oklch(0.34 0.075 250);
+  --accent-foreground: oklch(0.96 0.012 235);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.72 0.1 240 / 20%);
+  --input: oklch(0.72 0.1 240 / 26%);
+  --ring: oklch(0.65 0.14 240);
+  --chart-1: oklch(0.72 0.14 240);
+  --chart-2: oklch(0.7 0.13 200);
+  --chart-3: oklch(0.78 0.12 175);
+  --chart-4: oklch(0.62 0.17 270);
+  --chart-5: oklch(0.82 0.1 225);
+}
+
+/* 6. Dark Violet: deep purple backgrounds, violet accents */
+.dark-violet {
+  color-scheme: dark;
+  --background: oklch(0.19 0.05 300);
+  --foreground: oklch(0.96 0.012 300);
+  --card: oklch(0.235 0.06 300);
+  --card-foreground: oklch(0.96 0.012 300);
+  --popover: oklch(0.235 0.06 300);
+  --popover-foreground: oklch(0.96 0.012 300);
+  --primary: oklch(0.7 0.17 300);
+  --primary-foreground: oklch(0.19 0.05 300);
+  --secondary: oklch(0.3 0.06 300);
+  --secondary-foreground: oklch(0.96 0.012 300);
+  --muted: oklch(0.29 0.05 300);
+  --muted-foreground: oklch(0.75 0.045 300);
+  --accent: oklch(0.35 0.09 300);
+  --accent-foreground: oklch(0.96 0.012 300);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.7 0.1 300 / 22%);
+  --input: oklch(0.7 0.1 300 / 28%);
+  --ring: oklch(0.65 0.17 300);
+  --chart-1: oklch(0.7 0.17 300);
+  --chart-2: oklch(0.68 0.19 340);
+  --chart-3: oklch(0.72 0.14 270);
+  --chart-4: oklch(0.8 0.12 320);
+  --chart-5: oklch(0.6 0.2 285);
+}
+
+html[lang="fa"],
+[dir="rtl"] {
+  --app-font-sans:
+    "Vazirmatn Variable", "Inter Variable", Tahoma, ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}

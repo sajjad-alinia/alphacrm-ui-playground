@@ -1,0 +1,102 @@
+{
+  "header": {
+    "title": "AlphaCRM UI Playground",
+    "subtitle": "Multilingual layout, RTL/LTR, theming, date picker & data table evaluation",
+    "languageLabel": "Language",
+    "theme": {
+      "label": "Theme",
+      "groups": { "light": "Light themes", "dark": "Dark themes" },
+      "names": {
+        "light-default": "Light Default",
+        "light-ocean": "Light Ocean",
+        "light-emerald": "Light Emerald",
+        "dark-default": "Dark Default",
+        "dark-ocean": "Dark Ocean",
+        "dark-violet": "Dark Violet"
+      }
+    }
+  },
+  "typography": {
+    "badge": "Typography & Direction",
+    "heading": "Customer Relationship Management for Independent Teams",
+    "p1": "AlphaCRM helps independent salespeople organize customers, track opportunities, and manage daily activities.",
+    "p2": "Customer information should remain easy to access, even when working across multiple organizations.",
+    "p3Prefix": "This playground demonstrates how ",
+    "p3Bold": "typography, layout direction, components, and themes",
+    "p3Suffix": " behave across different languages.",
+    "bulletsTitle": "Key UI capabilities under evaluation:",
+    "bullets": {
+      "b1": "Instant RTL and LTR layout switching without reloading the page",
+      "b2": "Readable Persian and Latin typography with balanced line height and spacing",
+      "b3": "Consistent contrast across light and dark shadcn/ui color tokens",
+      "b4": "Aligned buttons, badges, inputs, and Radix portal overlays in every direction"
+    },
+    "infoTitle": "Multilingual Layout Evaluation",
+    "infoMessage": "Switching between English, Persian, and German immediately updates document direction, font families, Radix portal alignment, and locale-aware formatting.",
+    "primaryButton": "Create Opportunity",
+    "secondaryButton": "View Activity Log"
+  },
+  "datePicker": {
+    "title": "Date Picker Playground",
+    "description": "Evaluate locale-aware single-date selection, formatting, popover alignment, and RTL month navigation.",
+    "fieldLabel": "Follow-up Date",
+    "placeholder": "Pick a date",
+    "selectedLabel": "Selected date",
+    "noDateSelected": "No date selected",
+    "previewLabel": "Formatted date preview",
+    "isoLabel": "Local calendar value (YYYY-MM-DD)",
+    "todayButton": "Today",
+    "clearButton": "Clear Date",
+    "persianCalendarNoteTitle": "Automatic Jalali & Gregorian Calendar Switching",
+    "persianCalendarNote": "Note: Selecting Persian (فارسی) automatically switches the date picker to the Jalali (Solar Hijri) calendar with Persian month/weekday names and Persian numerals, while preserving the underlying calendar-independent date value.",
+    "ariaNextMonth": "Go to next month",
+    "ariaPrevMonth": "Go to previous month"
+  },
+  "customers": {
+    "title": "Customer Data Table",
+    "description": "Evaluate TanStack Table sorting, global search, pagination, row selection, status badges, and row dialogs.",
+    "searchLabel": "Search customers",
+    "searchPlaceholder": "Search by name, email, or phone...",
+    "clearSearch": "Clear search",
+    "selectedCount": "{{selected}} of {{total}} row(s) selected",
+    "columns": {
+      "selectAll": "Select all rows",
+      "selectRow": "Select row for {{name}}",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "status": "Status",
+      "createdAt": "Created At",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "actions": {
+      "openMenu": "Open actions for {{name}}",
+      "menuLabel": "Actions",
+      "view": "View",
+      "edit": "Edit"
+    },
+    "empty": {
+      "title": "No customers found",
+      "description": "No customer records match your current search filter."
+    },
+    "pagination": {
+      "pageInfo": "Page {{current}} of {{total}}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "dialogs": {
+      "viewTitle": "Customer Details",
+      "viewDescription": "Mock customer profile preview in AlphaCRM.",
+      "editTitle": "Edit Customer",
+      "editDescription": "Update mock customer fields locally in this playground.",
+      "customerId": "Customer ID",
+      "close": "Close",
+      "cancel": "Cancel",
+      "save": "Save Changes"
+    }
+  }
+}

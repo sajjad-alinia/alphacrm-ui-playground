@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AlphaCRM UI Playground</title>
+    <script>
+      // Apply the persisted theme before first paint (no flash). next-themes takes over after mount.
+      (function () {
+        try {
+          var key = "alphacrm-playground-theme";
+          var valid = [
+            "light-default",
+            "light-ocean",
+            "light-emerald",
+            "dark-default",
+            "dark-ocean",
+            "dark-violet",
+          ];
+          var stored = localStorage.getItem(key);
+          if (stored === "light" || stored === "dark") {
+            stored += "-default"; // migrate legacy values
+            localStorage.setItem(key, stored);
+          }
+          var theme = valid.indexOf(stored) > -1 ? stored : "light-default";
+          document.documentElement.classList.add(theme);
+        } catch (e) {
+          document.documentElement.classList.add("light-default");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
